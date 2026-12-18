@@ -1,54 +1,29 @@
-<div align="center">
-
 # 周良璞 · Liangpu Zhou
 
-### 材料科学 × 科学计算 Agent × 模型评测
-
-北京科技大学材料科学与工程本科生 · 化学竞赛决赛铜牌 · AI for Science
-
-[![AI for Science](https://img.shields.io/badge/Focus-AI_for_Science-2563EB)](https://github.com/liyu230405/dftforge)
-[![Model Evaluation](https://img.shields.io/badge/Focus-Model_Evaluation-168A72)](https://github.com/liyu230405/model-evaluation-skills)
-
-</div>
+北京科技大学 材料科学与工程本科生（辅修统计学） · 第 37 届中国化学奥林匹克决赛三等奖（铜牌）
+聚焦 **模型评测体系（LLM / VLA Evaluation）**、**评测驱动的数据飞轮（Eval-Driven Data Flywheel）** 与 **AI for Science**
 
 ## 关于我
+- **教育背景**：北京科技大学（USTB）材料科学与工程本科在读，系统修读概率论、数理统计、多元统计分析与机器学习课程
+- **实践经历**：具有一线具身智能 VLA 模型评测与数据闭环实践经验（覆盖原子能力 Rubric 设计、多模型对比诊断、OOD 基准审计与评测报告自动化），并曾参与智谱 AI 化学领域大模型推理数据构建、多模型匿名盲评与 GUI Agent 数据质检
+- **当前方向**：构建自动化 Verifier / 合成数据飞轮（RubricFlywheel），推进面向 ICML 2027 的酶热稳定性（Tₘ）预测偏差校准与具身评测研究
 
-我在北京科技大学学习材料科学与工程，关注如何把科研和模型评测任务做成可复现、可检查的工具与工作流。近期主要投入科学计算 Agent、模型评测，以及材料生成和筛选。
+## 核心 AI 工程与科研（Eval · Agent · AI4S）
+- [**model-evaluation-skills**](https://github.com/liyu230405/model-evaluation-skills) — 模型评测自动化工具链：VLA 版本对比报告生成、分层指标复算与基模测试质检初筛 Skills
+- [**dftforge**](https://github.com/liyu230405/dftforge) — 通用科学计算 Agent：确定性图运行时 + 多 DFT 引擎（Quantum ESPRESSO / VASP / ABINIT）与 MCP Server 接口
+- [**cdvae-crystal-screening**](https://github.com/liyu230405/cdvae-crystal-screening) — CDVAE 晶体材料生成六层评估基准与 CHGNet 物理代理 DFT 前筛工作流（Perov-5 / Carbon-24 / MP-20）
+- [**wavemind-electronics-emi**](https://github.com/liyu230405/wavemind-electronics-emi) — 民用电子 EMI 材料研究工作台（公开材料目录与有界模型探索）
 
-- 材料科学与工程本科在读
-- 曾参与化学领域大模型数据构建、质量控制与模型评测
-- 关注科学计算工作流、可靠评测和 AI for Science
-
-## 近期方向
-
-- **科学计算 Agent**：把任务规划与确定性执行、结果解析和验证分开，让计算过程可追踪、可恢复。
-- **模型评测工具**：将测试数据整理、指标计算、复核与报告流程做成可重复使用的工具。
-- **材料生成与筛选**：评估生成结构的有效性、多样性和新颖性，并探索 DFT 前筛流程。
-
-## 精选项目
-
-| 项目 | 简介 | 技术 |
-| --- | --- | --- |
-| **[DFT-Forge](https://github.com/liyu230405/dftforge)** | 面向科学计算的通用 Agent 工具链，支持 Quantum ESPRESSO、VASP 与 ABINIT；由确定性程序负责输入生成、执行、结果解析和验证，并记录运行证据。 | Python · FastAPI · SQLite · DFT |
-| **[模型评测 Skills](https://github.com/liyu230405/model-evaluation-skills)** | 收录 VLA 对比报告生成与基模测试质检初筛工具，强调指标复核、规则透明和人工最终判定。 | JavaScript · Python |
-| **[CDVAE Crystal Screening](https://github.com/liyu230405/cdvae-crystal-screening)** | 面向 Perov-5、Carbon-24 与 MP-20 的晶体生成评测和 DFT 前筛流程，覆盖结构质量、有效性、多样性与代理指标。 | Python · PyTorch · pymatgen · CHGNet |
-| **[WaveMind](https://github.com/liyu230405/wavemind-electronics-emi)** | 面向民用电子设备 EMI 研究的材料工作台，提供公开材料记录、工程约束筛选和边界明确的模型探索。 | JavaScript · CSS |
-| **[拼豆图纸工坊](https://github.com/liyu230405/pingdou-pattern-studio)** | 在浏览器本地把图片转换为带网格、色号和用量清单的拼豆图纸，可导出高清 PNG。 | TypeScript · React · Canvas |
-| **[MiniTag](https://github.com/liyu230405/minitag)** | DIY BLE 寻物器，包含 SwiftUI iOS App 与 XIAO nRF52840 固件。 | SwiftUI · CoreBluetooth · BLE |
-
-## 经历与荣誉
-
-- **北京科技大学** · 材料科学与工程本科在读
-- **智谱 AI** · 参与化学领域数据构建、质量控制与多模型评测
-- **化学竞赛** · 第 37 届中国化学奥林匹克决赛三等奖（铜牌）
+## 个人全栈与硬件作品（Agent · iOS · Web · BLE）
+- [**claude-remote**](https://github.com/liyu230405/claude-remote) — iPad 端远程查看 Claude Code 输出、下发指令与审批命令（Swift + Claude Agent SDK + Tailscale）
+- [**qwen-mobile-edit**](https://github.com/liyu230405/qwen-mobile-edit) — iPhone 远程控制本地 ComfyUI 运行 Qwen-Image 2.1 进行多轮生图与局部重绘（Swift）
+- [**minitag**](https://github.com/liyu230405/minitag) — DIY BLE 近距离寻物器：XIAO nRF52840 固件 + iOS SwiftUI App（无厂商网络与账号依赖）
+- [**pingdou-pattern-studio**](https://github.com/liyu230405/pingdou-pattern-studio) — 浏览器本地图片一键转拼豆图纸工具（TypeScript，支持网格、色号与用量清单）
 
 ## 技术与工具
+- **评测与数据**：VLA / LLM / GUI Agent Evaluation · Atomic Rubric · Eval–Data Lineage · Verifier / LLM-Judge · 统计学与显著性检验
+- **开发与科研**：Python · PyTorch · TypeScript / JavaScript · Swift · SQL · Git · Linux · LaTeX · pymatgen · CHGNet · Quantum ESPRESSO · VASP · ABINIT
 
-`Python` · `PyTorch` · `JavaScript` · `TypeScript` · `SQL` · `Git` · `pymatgen` · `CHGNet` · `Quantum ESPRESSO` · `VASP` · `ABINIT`
-
-## 联系
-
-- 邮箱：[liyu230405@gmail.com](mailto:liyu230405@gmail.com)
-- GitHub：[@liyu230405](https://github.com/liyu230405)
-
-欢迎交流科学计算 Agent、模型评测与材料信息学相关项目。
+## 联系我
+- Email: [liyu230405@gmail.com](mailto:liyu230405@gmail.com)
+- GitHub: [@liyu230405](https://github.com/liyu230405)
